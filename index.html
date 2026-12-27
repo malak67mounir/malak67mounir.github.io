@@ -39,7 +39,7 @@ nav{align-items:center}nav .sig{font-size:40px;margin:0 auto 0 0;padding:0 12px 
 #bar{position:fixed;top:0;left:0;height:4px;width:0;background:var(--soft);z-index:5}
 #bg{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:.45}
 #typ{font-size:clamp(20px,3vw,32px);color:var(--soft);min-height:1.7em;font-weight:bold}
-.mq{overflow:hidden;background:var(--red);color:#fff;padding:12px 0;white-space:nowrap;font-weight:bold}.mq div{display:flex;width:max-content;animation:mq 22s linear infinite}.mq span{white-space:pre}
+.mq{overflow:hidden;background:var(--red);color:#fff;padding:12px 0;white-space:nowrap;font-weight:bold}.mq div{display:flex;width:max-content;animation:mq 88s linear infinite}.mq span{white-space:pre}
 @keyframes mq{to{transform:translateX(-50%)}}
 .rv{opacity:0;translate:0 50px}.c{transition:opacity .7s,translate .7s,transform .15s,box-shadow .15s}
 .b{transition:scale .2s}.b:hover{scale:1.08}.t span{transition:.2s}.t span:hover{background:var(--red);color:#fff}
@@ -49,6 +49,11 @@ nav{align-items:center}nav .sig{font-size:40px;margin:0 auto 0 0;padding:0 12px 
 :is(#projects,#experience) .c:not(:last-child)::after{content:"";position:absolute;left:100%;top:50px;width:48px;height:4px;background:linear-gradient(90deg,var(--red),var(--soft))}
 :is(#projects,#experience) .g.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
 .arr{display:flex;gap:12px;justify-content:center}.arr button{width:48px;height:48px;border-radius:50%;border:2px solid var(--red);background:none;color:inherit;font-size:22px;cursor:pointer}.arr button:hover{background:var(--red);color:#fff}
+@media(max-width:700px){html{scroll-padding-top:140px}
+nav{padding:10px 3%;gap:8px 4px;justify-content:center}
+nav .sig{order:-2;font-size:32px;margin:0 auto 0 0}nav .sws{order:-1;gap:4px;font-size:11px}
+nav::after{content:"";flex-basis:100%;order:0}
+nav>a:not(.sig){order:1;flex:0 0 23.5%;text-align:center;font-size:12px;line-height:1.2;padding:7px 0;border:1px solid var(--red);border-radius:16px;white-space:nowrap}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap">
 </head>
@@ -57,7 +62,7 @@ nav{align-items:center}nav .sig{font-size:40px;margin:0 auto 0 0;padding:0 12px 
 <nav><a class=sig href="#">Malak</a><a href="#about">À propos</a><a href="#education">Formation</a><a href="#skills">Compétences</a><a href="#projects">Projets</a><a href="#experience">Expériences</a><a href="#certifications">Certificats</a><a href="#contact">Contact</a><span class=sws><span aria-hidden="true">FR</span><button class=sw id="lang" role="switch" aria-checked="false" aria-label="English"></button><span aria-hidden="true">EN</span></span><span class=sws><span aria-hidden="true">🌙</span><button class=sw id="mode" role="switch" aria-checked="false" aria-label="Mode clair"></button><span aria-hidden="true">☀️</span></span></nav>
 <header><div class=scene aria-hidden="true"><div class=cube><i>IA</i><i>Python</i><i>Santé</i><i>Data</i><i>C++</i><i>PHP</i></div></div><h1>MALAK<br>MOUNIR<span>.</span></h1>
 <div id=typ aria-hidden="true"></div><p>Junior Expert en Intelligence Artificielle et santé digitale, passionnée par les nouvelles technologies, la programmation et l’innovation médicale.</p><a class=b href="#projects">Voir mes projets</a><a class=b href="#contact">Me contacter</a><a class=b href="CV_Malak_Mounir_FR.pdf" download>CV (FR)</a><a class=b href="CV_Malak_Mounir_EN.pdf" download>CV (EN)</a></header>
-<div class=mq aria-hidden="true"><div><span>PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ </span><span>PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ </span></div></div>
+<div class=mq aria-hidden="true"><div><span>PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ </span><span>PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ PYTHON ✳ INTELLIGENCE ARTIFICIELLE ✳ DATA ✳ MEVISLAB ✳ ARDUINO ✳ C++ ✳ PHP ✳ </span></div></div>
 <main>
 <section id="about"><h2>À propos</h2><div class=g><article class=c><h3>L’ingénierie au service de l’innovation en santé</h3><p>Je suis Malak Mounir, Junior Expert en Intelligence Artificielle en santé, en formation à SUPTECH SANTÉ, à Mohammedia.</p><p>Mon parcours académique repose sur une approche technique et scientifique, associant la programmation, l’électronique, l’analyse de données et les technologies numériques appliquées au secteur médical.</p><p>À travers mes projets académiques, je développe mes compétences en développement informatique, conception de systèmes et résolution de problématiques techniques.</p><p>Mon ambition est de contribuer au développement de solutions numériques innovantes permettant d’améliorer les services de santé.</p></article></div></section>
 <section id="education"><h2>Formation</h2><div class=g><article class=c><h3>Cycle ingénieur (en cours)</h3><p>Génie Digital &amp; IA en Santé, SUPTECH SANTÉ. Formation orientée vers les bases de données, la programmation C++, l’imagerie médicale, la physiologie humaine et l’anatomie pour ingénieurs.</p></article><article class=c><h3>Classes préparatoires intégrées (2023-2025)</h3><p>SUPTECH SANTÉ, Mohammedia. Acquisition des fondamentaux scientifiques, mathématiques, informatiques et techniques nécessaires à la formation d’ingénieur.</p></article></div></section>
